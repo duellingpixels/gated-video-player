@@ -1,0 +1,14 @@
+{
+    "name": "duellingpixels/gated-video-player",
+    "description": "WordPress plugin for gated video content with email opt-in lead capture",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "GatedVideoPlayer\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.0"
+    }
+}
